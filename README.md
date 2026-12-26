@@ -10,8 +10,10 @@ Minimal [Eve](https://eve.dev) agent for Slack Q&A (idea 2 from the Project samp
 | `agent/instructions.md` | Office-hours personality |
 | `agent/channels/slack.ts` | Slack via Vercel Connect |
 | `agent/channels/eve.ts` | Default HTTP / TUI channel |
+| `agent/extensions/board.ts` | Vercel Board participant (`@eve/board`) |
 | `agent/tools/lookup_company_doc.ts` | Keyword lookup over `knowledge/` |
 | `knowledge/*.md` | Seeded company notes (demo content) |
+| `docs/vercel-board-workflow.md` | Board conventions, webhook, and setup for Chris |
 
 ## Quick start (local TUI)
 
@@ -23,6 +25,8 @@ pnpm dev
 ```
 
 In the TUI, run `/model` if needed, then chat. Slack itself only works against a **deployed** URL (Connect delivers events to Vercel, not localhost).
+
+Board idea work is documented in **[docs/vercel-board-workflow.md](./docs/vercel-board-workflow.md)**. Beves does not send that workflow to Slack.
 
 ## Slack + deploy
 
